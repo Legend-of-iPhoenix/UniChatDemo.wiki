@@ -8,8 +8,8 @@ var bot_username = "testBot";
 //bot command recognition character.
 var bot_header_char = "!";
 
-//register the bot.
-registerBot(bot_username, bot_header_char);
+//register the bot. Syntax: registerBot(bot_username, bot_header_char, callback). callback is the name of the function to be called whenever a message starts with the command header.
+registerBot(bot_username, bot_header_char, executeBot);
 
 //this is the function called whenever a message starts with the command header.
 function executeBot(data) {
