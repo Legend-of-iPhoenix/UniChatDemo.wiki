@@ -16,7 +16,7 @@ function executeTestBot(data) {
   var raw_timestamp = data.rawTimestamp;
   //if the first 4 characters of the message, minus the command header, are "ping", then highlight the user and say, "Pong!".
   if (message.substring(4) == "ping") {
-  	respond(username + ": Pong!","testBot");
+  	respond(username + ": Pong!","testBot",data);
   }
 }
 ```
