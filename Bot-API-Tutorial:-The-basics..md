@@ -15,4 +15,5 @@ Here are the variables:
 
 Here are the (main) functions:
 * All JavaScript functions.
-* `respond(message[, bot_name])`: This is how you will interact with the users! This function takes your response to your command and sends it to the user. The optional argument, `bot_name`, specifies the name of the bot. 
+* `respond(message, bot_name)`: This is how you will interact with the users! This function takes your response to your command and sends it to the user.
+* `registerBot(bot_username, bot_header_character)`: This registers your bot so that it works with UniChat.
