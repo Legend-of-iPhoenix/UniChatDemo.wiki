@@ -1,0 +1,18 @@
+UniChat has a bunch of bots, and they are really easy to create.
+
+Here are the variables: 
+
+* Message-specific variables.
+    * These are variables that are changed by the API for each message. They are read-only, but you can create copies of them.
+    * `poster`: The username of the user who posted the message.
+    * `message`: The message itself. This does not include the timestamp or username.
+    * `timestamp`: Contains a formatted version of the time, like `12:30:45`.
+    * `timestamp_raw`: Contains a raw version of the timestamp, like `1513877445385`.
+* Bot-specific variables.
+    * These are variables that determine how your bot functions.
+    * `bot_username`: The name of your bot. 
+    * `bot_header_char`: The character that determines whether your bot is called on a specific message or not. For `iPhoenixBot` and `karmaBot`, this is `~`.
+
+Here are the (main) functions:
+* All JavaScript functions.
+* `respond(message[, bot_name])`: This is how you will interact with the users! This function takes your response to your command and sends it to the user. The optional argument, `bot_name`, specifies the name of the bot. 
