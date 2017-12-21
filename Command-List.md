@@ -1,9 +1,19 @@
-Here is a list of commands for `[iPhoenixBot]`. More will eventually be added in the future. Things in parenthesis are my comments and are not part of the command.
+Here is a list of commands for the bots, organized by the name of the bot. More will eventually be added in the future.
+Commands that have a ~~strike~~ through them are works in progress and are **not** functional (at the time of the last edit)
 
-* `~rules -> Please stop breaking the Rules.` 
-* `~spam -> Please stop spamming.`
-* `~releasethebots -> THE BOTS HAVE BEEN RELEASED!!!`
-* `~stophating -> It has "Beta" in the title for a reason.`
-* `~commandlist (~factoids, ~commands) -> (link to this page)` 
-* `~bad -> That's so bad, it's almost impressive` (credit to TheLastMillennial)
-* `~profile <username> -> (link to <username>’s profile)`
+* Commands for `iPhoenixBot`:
+    * `~rules`: `Please stop breaking the Rules.`
+    * `~spam`: `Please stop spamming.`
+    * `~releasethebots`: `THE BOTS HAVE BEEN RELEASED!!!`
+    * `~stophating`: `It has "Beta" in the title for a reason.`
+    * `~commandlist (~factoids, ~commands)`: (link to this page) (`~factoids`, `~commands`, and `~commandlist` do the same thing)
+    * `~bad`: `That's so bad, it's almost impressive.` (credit to TheLastMillennial)
+* Commands for `karmaBot`:
+    * `~profile <username>`: (link to `<username>`’s profile)
+    * `~rank <username>`: (tells you `<username>`'s rank, i.e. #1 for the user with the most karma)
+    * `~karma <username>`: (tells you how much karma `<username>` has)
+    * ~~`~links <username>`~~: Shows usernames that have been linked to `<username>`
+    * **Please note that usernames for** `karmaBot` **are case sensitive.**
+        * **For example,** `~rank _iphoenix_` **will give** `_iphoenix_`**`s rank, not** `_iPhoenix_`**'s rank.**
+    * **If no username is entered, then the username of the user who executed the command will be the username.**
+        * **For example, if** `_iPhoenix_` **typed** `~karma` **, then** `karmaBot` **would return** `_iPhoenix_`**'s karma.**
