@@ -9,11 +9,15 @@ var bot_username = "testBot";
 var bot_header_char = "!";
 
 //register the bot. Syntax: registerBot(bot_username, bot_header_char, callback). callback is the name of the function to be called whenever a message starts with the command header.
-registerBot(bot_username, bot_header_char, executeBot);
+registerBot(bot_username, bot_header_char, "executeBot");
 
 //this is the function called whenever a message starts with the command header.
 function executeBot(data) {
-  //The API inserts code here that creates the read-only variables from the data passed to the function.
+  //This code initializes the variables:
+  var poster = data.poster;
+  var message = data.message;
+  var timestamp = data.timestamp;
+  var raw_timestamp = data.rawTimestamp;
   //if the first 4 characters of the message, minus the command header, are "ping", then highlight the user and say, "Pong!".
   if (message.substring(4) == "ping") {
   	respond(username + ": Pong!");
