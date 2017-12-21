@@ -14,6 +14,6 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
     * `~karma <username>`: (tells you how much karma `<username>` has)
     * ~~`~links <username>`~~: Shows usernames that have been linked to `<username>`
     * **Please note that usernames for** `karmaBot` **are case sensitive.**
-        * **For example,** `~rank _iphoenix_` **will give** `_iphoenix_`**`s rank, not** `_iPhoenix_`**'s rank.**
+        * **For example,** `~rank _iphoenix_` **will give** `_iphoenix_`**'s rank, not** `_iPhoenix_`**'s rank.**
     * **If no username is entered, then the username of the user who executed the command will be the username.**
         * **For example, if** `_iPhoenix_` **typed** `~karma` **, then** `karmaBot` **would return** `_iPhoenix_`**'s karma.**
