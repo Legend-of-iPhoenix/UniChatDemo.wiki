@@ -1,1 +1,1 @@
-Welcome to the UniChatDemo wiki!
+Welcome to the UniChat wiki!
