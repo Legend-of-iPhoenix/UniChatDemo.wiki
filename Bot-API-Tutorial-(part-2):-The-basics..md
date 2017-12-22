@@ -26,3 +26,5 @@ Here are the (main) functions:
 * `activateBot(bot_name)`: Makes a bot that is inactive active and ready to accept commands.
 * `deactivateBot(bot_name)`: Makes a bot that is active inactive and not accepting commands.
 * `log(messageStatus, message)`: Logs data to the botAPI console. The input `messageStatus` is one of the three constants, `messageStatus.error`, `messageStatus.warning`, or `messageStatus.message`. The message is whatever you want to log to the console.
+
+Be sure to check out [Part 3: Creating your first bot.](https://github.com/Legend-of-iPhoenix/UniChatDemo/wiki/Bot-API-Tutorial-(part-3):-Simple-Bot-%231 "Part 3")
