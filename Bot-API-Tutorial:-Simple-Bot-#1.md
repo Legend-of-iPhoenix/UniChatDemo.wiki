@@ -4,8 +4,10 @@ To get started, we recommend copying the following code to a blank document in a
 
 ```
 
-//register the bot. Syntax: registerBot(bot_username, bot_header_char, callback). callback is the name of the function to be called whenever a message starts with the command header.
-registerBot("testBot", "!", "executeTestBot");
+//when the page loads, register the bot. Syntax: registerBot(bot_username, bot_header_char, callback). callback is the name of the function to be called whenever a message starts with the command header.
+window.onload = function() {
+  registerBot("testBot", "!", "executeTestBot");
+}
 
 //this is the function called whenever a message starts with the command header. We recommend function names of the format execute<bot_username>
 function executeTestBot(data) {
