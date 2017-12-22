@@ -20,11 +20,13 @@ Here are the variables:
 
 Here are the (main) functions:
 * All JavaScript functions.
-* `respond(message, bot_name, data)`: This is how you will interact with the users! This function takes your response to your command and sends it to the user. The data argument is passed by the function that you put the commands in.
-* `registerBot(bot_name, bot_header_character)`: This registers your bot so that it works with UniChat.
-* `initializeBots()`: This function is called when the API is ready for the bots to be loaded. If you have multiple bots, then they should share the same `initializeBots()` function. This is where you put your `registerBot()` function calls.
-* `activateBot(bot_name)`: Makes a bot that is inactive active and ready to accept commands.
-* `deactivateBot(bot_name)`: Makes a bot that is active inactive and not accepting commands.
+* `var bot = new Bot(bot_name, bot_command_header)`: This function creates a bot, `bot` (of course, you should change this to whatever `bot_name` is, for clarity), that you can do things with.
+* `bot.register()`: This registers your bot (created with the previous command) so that it works with UniChat.
+* `respond(message, data)`: This is how you will interact with the users! This function takes your response to your command and sends it to the user. The data argument is passed by the function that you put the commands in.
+* `bot.executeCommand = function(data) {}`: This is the main part of your bot. This is where command data is sent to be parsed by your scripts.
+* `initializeBots()`: This function is called when the API is ready for the bots to be loaded. If you have multiple bots, then they should share the same `initializeBots()` function. This is where you put your `bot.register()` function calls.
+* `bot.activate()`: Makes an inactive bot active.
+* `bot.deactivate()`: Makes a bot that is active inactive and not accepting commands.
 * `log(messageStatus, message)`: Logs data to the botAPI console. The input `messageStatus` is one of the three constants, `messageStatus.error`, `messageStatus.warning`, or `messageStatus.message`. The message is whatever you want to log to the console.
 
 Be sure to check out [Part 3: Creating your first bot.](https://github.com/Legend-of-iPhoenix/UniChatDemo/wiki/Bot-API-Tutorial-(part-3):-Simple-Bot-%231 "Part 3")
