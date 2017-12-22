@@ -22,7 +22,7 @@ function executeTestBot(data) {
 }
 ```
 
-Save this file as "main.js", and you are done!
+Save this file as "bots.js", and you are done!
 
 
 This code creates a bot called `testBot`, which is called whenever a message starts with `!` that responds `Pong!` whenever a user types `!ping`.
