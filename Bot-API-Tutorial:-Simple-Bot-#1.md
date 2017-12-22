@@ -3,7 +3,7 @@ UniChat bots have very simple syntax.
 To get started, we recommend copying the following code to a blank document in any text editor, though we recommend Sublime Text.
 
 ```
-//when the page loads, register the bot(s). If you are doing multiple bots, you should put the registerBot commands in the same initializeBots block. Syntax: registerBot(bot_username, bot_header_char, callback). callback is the name of the function to be called whenever a message starts with the command header.
+//when UniChat is ready to load bots, register the bot(s). If you are doing multiple bots, you should put the registerBot commands in the same initializeBots block. Syntax: registerBot(bot_username, bot_header_char, callback). callback is the name of the function to be called whenever a message starts with the command header.
 function initializeBots() {
   registerBot("testBot", "!", "executeTestBot");
 }
