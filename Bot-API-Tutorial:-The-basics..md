@@ -12,6 +12,11 @@ Here are the variables:
     * These are variables that determine how your bot functions.
     * `bot_username`: The name of your bot. 
     * `bot_header_char`: The character that determines whether your bot is called on a specific message or not. For `iPhoenixBot` and `karmaBot`, this is `~`.
+* Universal constants.
+    * These are constants that cannot be changed and are used in functions.
+        * `messageStatus.error`: Used with `log()`, this signifies that something has gone wrong.
+        * `messageStatus.warning`: Used with `log()`, this signifies that something might go wrong.
+        * `messageStatus.message`: Used with `log()`, this signifies that everything is fine.
 
 Here are the (main) functions:
 * All JavaScript functions.
@@ -20,3 +25,4 @@ Here are the (main) functions:
 * `initializeBots()`: This function is called when the API is ready for the bots to be loaded. If you have multiple bots, then they should share the same `initializeBots()` function. This is where you put your `registerBot()` function calls.
 * `activateBot(bot_name)`: Makes a bot that is inactive active and ready to accept commands.
 * `deactivateBot(bot_name)`: Makes a bot that is active inactive and not accepting commands.
+* `log(messageStatus, message)`: Logs data to the botAPI console. The input `messageStatus` is one of the three constants, `messageStatus.error`, `messageStatus.warning`, or `messageStatus.message`. The message is whatever you want to log to the console.
