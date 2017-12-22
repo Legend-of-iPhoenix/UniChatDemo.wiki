@@ -1,0 +1,3 @@
+To start, download the bot API testing environment by clicking [here](https://github.com/Legend-of-iPhoenix/UniChat-botAPI/archive/master.zip "Click to download the bot API testing environment.").
+
+Then, you will want to read the `README.md` file, to learn more about the testing environment. When you are done with that, you can continue to [Part 3: Creating your first bot](https://github.com/Legend-of-iPhoenix/UniChatDemo/wiki/Bot-API-Tutorial:-Simple-Bot-%231 "Part 3").
