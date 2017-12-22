@@ -1,8 +1,8 @@
 UniChat bots have very simple syntax.
 
-To get started, we recommend copying the following code into `bots.js`, located in the `/js/` folder of the download. You will need to remove all of the pre-generated sample code.
+To get started, we recommend understanding the following example. The code is also located in `/js/bots.js`, which is where you put your other bots. (of course, you would delete this code and replace it with your bots. This is just an example to help you understand the concept).
 
-We recommend the text editor Sublime Text.
+We highly recommend the text editor Sublime Text.
 
 ```
 //Create a bot, "testBot", that gets called whenever a message starts with "!"
@@ -27,7 +27,7 @@ testBot.executeCommand =  function(data) {
 }
 ```
 
-Save this file, and you are done! You can now test out your new bot by launching `index.html` from the download.
+You can test out this bot by launching `index.html` from the download. If you make any other bots in the `/js/bots.js` file, then you can test them out by launching the same file.
 
 This code creates a bot called `testBot`, which is called whenever a message starts with `!` that responds `Pong!` whenever a user types `!ping`.
 
@@ -43,4 +43,4 @@ Note that, for bots to work on the full version of UniChat, they have to be adde
 
 If your bot is done, then you can submit your bot's code to us, and we will implement it. We recommend sending us the bot's code somehow. A good option is to create a Github repo for the bot and send us a link to the repo by highlighting the "user" `bots` and pasting the link.
 
-We will add your bot as soon as possible if it is good enough.
+We will add your bot as soon as possible! (if it is good enough)
