@@ -5,13 +5,16 @@ To get started, we recommend copying the following code into `bots.js`, located 
 We recommend the text editor Sublime Text.
 
 ```
-//when UniChat is ready to load bots, register the bot(s). If you are doing multiple bots, you should put the registerBot commands in the same initializeBots block. Syntax: registerBot(bot_username, bot_header_char, callback). Note that callback is the name of the function *in quotes* to be called whenever a message starts with the command header.
+//Create a bot, "testBot", that gets called whenever a message starts with "!"
+var testBot = new Bot("testBot", "!");
+
+//When UniChat is ready to load bots, register the bot(s). If you are doing multiple bots, you should put the bot.register() commands in the same initializeBots block. Syntax: bot.register().
 function initializeBots() {
-  registerBot("testBot", "!", "executeTestBot");
+  testBot.register();
 }
 
-//this is the function called whenever a message starts with the command header. We recommend function names of the format execute<bot_username> to prevent overlap.
-function executeTestBot(data) {
+//this is the function called whenever a message starts with the command header. 
+testBot.executeCommand =  function(data) {
   //This code initializes the variables:
   var poster = data.poster;
   var message = data.message;
@@ -19,7 +22,7 @@ function executeTestBot(data) {
   var raw_timestamp = data.rawTimestamp;
   //if the first 4 characters of the message (starting from 0), minus the command header, are "ping", then highlight the user and say, "Pong!".
   if (message.substring(0,4) == "ping") {
-  	respond(poster + ": Pong!","testBot",data);
+  	respond(poster + ": Pong!",data);
   }
 }
 ```
