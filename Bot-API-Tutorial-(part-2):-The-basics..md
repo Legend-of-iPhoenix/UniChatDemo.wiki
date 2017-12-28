@@ -22,7 +22,7 @@ Here are the (main) functions:
 * All JavaScript functions.
 * `var bot = new Bot(bot_name, bot_command_header)`: This function creates a bot, `bot` (of course, you should change this to whatever `bot_name` is, for clarity), that you can do things with.
 * `bot.register()`: This registers your bot (created with the previous command) so that it works with UniChat.
-* `respond(message)`: This is how you will interact with the users! This function takes your response to your command and sends it to the user.
+* `this.respond(message)`: This is how you will interact with the users! This function takes your response to your command and sends it to the user.
 * `bot.executeCommand = function(data) {}`: This is the main part of your bot. This is where command data is sent to be parsed by your scripts.
 * `initializeBots()`: This function is called when the API is ready for the bots to be loaded. If you have multiple bots, then they should share the same `initializeBots()` function. This is where you put your `bot.register()` function calls.
 * `bot.activate()`: Makes an inactive bot active.
