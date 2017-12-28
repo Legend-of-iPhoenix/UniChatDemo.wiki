@@ -12,8 +12,10 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
     * `~profile <username>`: (link to `<username>`’s profile)
     * `~rank <username>`: (tells you `<username>`'s rank, i.e. #1 for the user with the most karma)
     * `~karma <username>`: (tells you how much karma `<username>` has)
-    * ~~`~links <username>`~~: Shows usernames that have been linked to `<username>`
     * **Please note that usernames for** `karmaBot` **are case sensitive.**
         * **For example,** `~rank _iphoenix_` **will give** `_iphoenix_`**'s rank, not** `_iPhoenix_`**'s rank.**
     * **If no username is entered, then the username of the user who executed the command will be the username.**
         * **For example, if** `_iPhoenix_` **typed** `~karma` **, then** `karmaBot` **would return** `_iPhoenix_`**'s karma.**
+* Commands for `wompBot`:
+    * `#gamma(<value>)`: Calculates the [Gamma Function](https://en.wikipedia.org/wiki/Gamma_function) at the input, `<value>`.
+    * `#beta(<x>, <y>)`: Calculates the [Beta Function](https://en.wikipedia.org/wiki/Beta_function) at the point `(<x>, <y>)`.
