@@ -24,6 +24,9 @@ Here are the (main) functions:
 * `bot.register()`: This registers your bot (created with the previous command) so that it works with UniChat.
 * `bot.respond(message)`: This is how you will interact with the users! This function takes your response to your command and sends it to the user.
 * `bot.executeCommand = function(data) {}`: This is the main part of your bot. This is where command data is sent to be parsed by your scripts.
+* `bot.userJoined = function(data) {}`: This is called when a user joins the room.
+* `bot.userLeft = function(data) {}`: This is called when a user leaves the room.
+* `bot.defineSimpleCommand(command, response)`: This defines a simple command. Whenever `command` is sent, your bot responds with `response`.
 * `initializeBots()`: This function is called when the API is ready for the bots to be loaded. If you have multiple bots, then they should share the same `initializeBots()` function. This is where you put your `bot.register()` function calls.
 * `bot.activate()`: Makes an inactive bot active.
 * `bot.deactivate()`: Makes a bot that is active inactive and not accepting commands.
