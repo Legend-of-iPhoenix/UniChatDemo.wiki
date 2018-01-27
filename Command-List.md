@@ -30,8 +30,8 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
     * `|promote <product>`: Generates a random message to promote <product>.
 
 * Commands for `SM84CEBot`: (EDITING IN PROGRESS)
-    * `~droneattack`: 
-    * `~botattack`: 
+    * `~droneattack`: <User>: This is an attack of the Universal Paperclips drones.  You'd better run!!
+    * `~botattack`: <User>: This is an attack of the UniChat Bots.  RUUUN!!
     * `~cookie`: 
     * `~ban`: 
     * `~xd`: 
