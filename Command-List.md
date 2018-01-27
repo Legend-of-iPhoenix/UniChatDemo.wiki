@@ -22,3 +22,9 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
 * Commands for `roomBOT`: 
     * Sending roomBOT a PM with a valid room name will make it reply back with a PM to you containing a link to the room.
     * Highlighting roomBOT (`roomBOT: #roomName`) with a valid room name will make it reply back with a message with a link to the room.
+
+* Commands for `outerBot`:
+    * `|status`: Get the status of outerBot including version number.
+    * `|destroy <subject>`: "<User> destroys <subject>."
+    * `|throw <subject>`: "<User> throws <subject>."
+    * `|promote <product>`: Generates a random message to promote <product>.
