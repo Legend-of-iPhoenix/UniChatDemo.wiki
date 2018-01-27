@@ -30,6 +30,15 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
     * `|promote <product>`: Generates a random message to promote <product>.
 
 * Commands for `SM84CEBot`: (EDITING IN PROGRESS)
-    * `~droneatteck`:
-    * `~`:
-    * `~`:
+    * `~droneattack`: 
+    * `~botattack`: 
+    * `~cookie`: 
+    * `~ban`: 
+    * `~xd`: 
+    * `~releasethehypnodrones`: 
+    * `~installcycle`: 
+    * `~powercycle`: 
+    * `~sm84ce`: 
+    * `~ping`: 
+    * `~banhammer`: 
+    * `~order`: 
