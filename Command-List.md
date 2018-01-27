@@ -25,9 +25,9 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
 
 * Commands for `outerBot`:
     * `|status`: Get the status of outerBot including version number.
-    * `|destroy <subject>`: "<User> destroys <subject>."
-    * `|throw <subject>`: "<User> throws <subject>."
-    * `|promote <product>`: Generates a random message to promote <product>.
+    * `|destroy <subject>`: "`<User>` destroys `<subject>`."
+    * `|throw <subject>`: "`<User>` throws `<subject>`."
+    * `|promote <product>`: Generates a random message to promote `<product>`.
 
 * Commands for `SM84CEBot`: (EDITING IN PROGRESS)
     * `~droneattack`: <User>: This is an attack of the Universal Paperclips drones.  You'd better run!!
