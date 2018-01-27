@@ -28,3 +28,8 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
     * `|destroy <subject>`: "<User> destroys <subject>."
     * `|throw <subject>`: "<User> throws <subject>."
     * `|promote <product>`: Generates a random message to promote <product>.
+
+* Commands for `SM84CEBot`: (EDITING IN PROGRESS)
+    * `~droneatteck`:
+    * `~`:
+    * `~`:
