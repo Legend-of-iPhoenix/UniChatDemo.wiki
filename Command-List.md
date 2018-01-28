@@ -35,13 +35,20 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
 * Commands for `SM84CEBot`: (EDITING IN PROGRESS)
     * `~droneattack`: <User>: This is an attack of the Universal Paperclips drones.  You'd better run!!
     * `~botattack`: <User>: This is an attack of the UniChat Bots.  RUUUN!!
-    * `~cookie`: 
-    * `~ban`: 
-    * `~xd`: 
-    * `~releasethehypnodrones`: 
-    * `~installcycle`: 
-    * `~powercycle`: 
-    * `~sm84ce`: 
-    * `~ping`: 
-    * `~banhammer`: 
-    * `~order`: 
+    * `~cookie`: _iPhoenix_, LAX18, others: someone wanted you to have this cookie!
+    * `~banhammer`: Don't make _iPhoenix_ ban you...
+                    ------[#] :(
+                    uh oh... Someone's going to have a BAD day...
+    * `~xd`: DoorsCS told me to tell you that xd is not an actual face.  Stop it.
+    * `~releasethehypnodrones`: Releasing the HypnoDrones...
+                                **waits 1 second**
+                                The HypnoDrones have been released!  _iPhoenix_, are you ready to be turned into paperclips?
+    * `~installcycle`: Have you tried uninstalling and reinstalling?
+    * `~powercycle`: DoorsCS told me to ask you if you've tried turning it off and back on again.  He also wants you to look at this: https://youtu.be/nn2FB1P_Mn8
+    * `~sm84ce`: SM84CE: ping!
+    * `~ping`: pong!
+    * `~ban`: Don't make _iPhoenix_ ban you...
+    * `~order`: ORDER! ORDER in the chatroom!!
+                If <User> is _iPhoenix_: bang his banhammer
+                If <User> is SM84CE: bang his hammer
+                If <User> is someone else: bang his/her hammer.
