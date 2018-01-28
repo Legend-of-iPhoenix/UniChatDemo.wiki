@@ -49,6 +49,6 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
     * `~ping`: pong!
     * `~ban`: Don't make \_iPhoenix\_ ban you...
     * `~order`: ORDER! ORDER in the chatroom!!
-                If <User> is \_iPhoenix\_: bang his banhammer
-                If <User> is SM84CE: bang his hammer
-                If <User> is someone else: bang his/her hammer.
+        * If the poster is \_iPhoenix\_: bang his banhammer
+        * If the poster is SM84CE: bang his hammer
+        * If the poster is someone else: bang his/her hammer.
