@@ -7,5 +7,5 @@ The following can be used on the default UniChat room and are turned into emotes
 :O= - Vomit  
 ? - Question 
 ;) - Wink  
-:roll: - Eye Roll
+:roll: - Eye Roll  
 
