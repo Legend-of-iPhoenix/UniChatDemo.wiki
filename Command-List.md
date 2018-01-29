@@ -35,7 +35,7 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
 * Commands for `SM84CEBot`: (EDITING IN PROGRESS)
     * `~droneattack`: <User>: This is an attack of the Universal Paperclips drones.  You'd better run!!
     * `~botattack`: <User>: This is an attack of the UniChat Bots.  RUUUN!!
-    * `~cookie`: _iPhoenix_, LAX18, others: someone wanted you to have this cookie!
+    * `~cookie`: _\iPhoenix_\, LAX18, others: someone wanted you to have this cookie!
     * `~banhammer`: Don't make \_iPhoenix\_ ban you...
                     ------[#] :(
                     uh oh... Someone's going to have a BAD day...
