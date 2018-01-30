@@ -31,6 +31,7 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
     * `|promote <product>`: Generates a random message to promote `<product>`.
     * `|sarcasm <text>`: "`<User>` says "`<text>`" sarcastically."
     * `|options <number>`: Gives you `<number>` options on what to do.
+    * `|analysis`: Gives a random analysis of the current situation.
 
 * Commands for `SM84CEBot`: (EDITING IN PROGRESS)
     * `~droneattack`: <User>: This is an attack of the Universal Paperclips drones.  You'd better run!!
