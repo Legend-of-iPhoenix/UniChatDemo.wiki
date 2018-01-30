@@ -6,6 +6,7 @@ The following emotes can be used on all UniChat chatrooms!
 - :D - Happy
 - :O= - Vomit
 - ??? - Question
+- !!! - Exclamation
 - ;) - Wink
 - :roll: - Eye Roll  
 
