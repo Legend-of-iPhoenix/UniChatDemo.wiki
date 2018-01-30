@@ -5,8 +5,8 @@ The following emotes can be used on all UniChat chatrooms!
 - :o - Whistle
 - :D - Happy
 - :O= - Vomit
-- ??? - Question
-- !!! - Exclamation
+- ??? - Question Mark
+- !!! - Exclamation Point
 - ;) - Wink
 - :roll: - Eye Roll  
 
