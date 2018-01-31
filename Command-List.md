@@ -1,6 +1,8 @@
 Here is a list of commands for the bots, organized by the name of the bot. More will eventually be added in the future.
 Commands that have a ~~strike~~ through them are works in progress and are **not** functional (at the time of the last edit)
-
+* Console Commands:
+    * `bots: listing`: Gives a listing of the currently active bots.
+    * `bots: reload`: This permission-restricted command reloads the bots.
 * Commands for `iPhoenixBot`:
     * `~rules`: `Please stop breaking the Rules.`
     * `~spam`: `Please stop spamming.`
