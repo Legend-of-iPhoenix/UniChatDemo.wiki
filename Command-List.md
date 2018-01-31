@@ -1,5 +1,8 @@
 Here is a list of commands for the bots, organized by the name of the bot. More will eventually be added in the future.
 Commands that have a ~~strike~~ through them are works in progress and are **not** functional (at the time of the last edit)
+
+Be sure to check the [Command Formatting](https://github.com/Legend-of-iPhoenix/UniChatDemo/wiki/Command-Formatting) page to learn how these commands are formatted.
+
 * Console Commands:
     * `bots: listing`: Gives a listing of the currently active bots.
     * `bots: reload`: This permission-restricted command reloads the bots.
@@ -23,9 +26,9 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
     * `#beta(<x>, <y>)`: Calculates the [Beta Function](https://en.wikipedia.org/wiki/Beta_function) at the point `(<x>, <y>)`.
 * Commands for `roomBOT`: 
     * Sending roomBOT a PM with a valid room name will make it reply back with a PM to you containing a link to the room.
-    * Highlighting roomBOT (`roomBOT: #roomName`) with a valid room name will make it reply back with a message with a link to the room.
+    * Highlighting roomBOT (`roomBOT: #<roomName>`) with a valid room name will make it reply back with a message with a link to the room.
 
-* Commands for `outerBot`: (`[argument]` = optional, `<argument>` = mandatory)
+* Commands for `outerBot`:
     * `|status`: Get the status of outerBot including version number.
     * `|version`: The same as `|status`.
     * `|destroy <subject>`: "`<User>` destroys `<subject>`."
@@ -38,7 +41,7 @@ Commands that have a ~~strike~~ through them are works in progress and are **not
 * Commands for `SM84CEBot`: (EDITING IN PROGRESS)
     * `~droneattack`: <User>: This is an attack of the Universal Paperclips drones.  You'd better run!!
     * `~botattack`: <User>: This is an attack of the UniChat Bots.  RUUUN!!
-    * `~cookie`: _\iPhoenix_\, LAX18, others: someone wanted you to have this cookie!
+    * `~cookie`: \_iPhoenix\_, LAX18, others: someone wanted you to have this cookie!
     * `~banhammer`: Don't make \_iPhoenix\_ ban you...
                     ------[#] :(
                     uh oh... Someone's going to have a BAD day...
