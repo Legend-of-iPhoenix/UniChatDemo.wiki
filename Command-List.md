@@ -57,4 +57,6 @@ Be sure to check the [Command Formatting](https://github.com/Legend-of-iPhoenix/
     * `~order`: ORDER! ORDER in the chatroom!!
         * If the poster is \_iPhoenix\_: bang his banhammer
         * If the poster is SM84CE: bang his hammer
-        * If the poster is someone else: bang his/her hammer.
+        * If the poster is someone else: bang his/her hammer.  
+* Commands for `afkbot`
+  * `~afk` : Either marks you as AFK or removes you from the list. NOTE: IF YOU SEND A MESSAGE WHILE HAVING 'AFK' STATUS, YOU ARE REMOVED FROM THE AFK LIST!!!
