@@ -2,7 +2,7 @@ You can join or create a chatroom by using the input box or going to `https://le
 
 Room names can only include letters, numbers, and underscores (RegEx word characters, for those familiar with that).
 
-# Reserved Chatrooms
+### Reserved Chatrooms
 
 The following is a list of chatrooms designated for a specific purpose. These are admin-endorsed and changing this list without permission is not allowed.
 
