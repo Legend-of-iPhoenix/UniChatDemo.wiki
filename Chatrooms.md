@@ -6,6 +6,6 @@ Room names can only include letters, numbers, and underscores (RegEx word charac
 
 The following is a list of chatrooms designated for a specific purpose. These are admin-endorsed and changing this list without permission is not allowed.
 
-The default chatroom on  is called "_default". This means it can be accessed with `https://legend-of-iphoenix.github.io/UniChatDemo/?room=_default` as well as `https://legend-of-iphoenix.github.io/UniChatDemo/`.
+The default chatroom on the UniChat homepage is called "_default". This means it can be accessed with `https://legend-of-iphoenix.github.io/UniChatDemo/?room=_default` as well as `https://legend-of-iphoenix.github.io/UniChatDemo/`.
 
 Bot development is reserved to the chatroom [`BotDevelopment`](https://legend-of-iphoenix.github.io/UniChatDemo/?room=BotDevelopment).
