@@ -10,7 +10,7 @@ The following emotes can be used on all UniChat chatrooms!
 - ";)" - Wink
 - ":roll:" - Eye Roll  
 - ":S" - Confused Emoji  
-- ":ro\fl:" - Rolling On The Floor Laughing 
+- ":rofl:" - Rolling On The Floor Laughing 
 - "X(" - Angry Face
 - ":(" - Sad Face
   
