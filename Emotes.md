@@ -16,4 +16,4 @@ The following emotes can be used on all UniChat chatrooms!
 - `:p` - Alternate tongue out emote
 - `O.o` - Confused
   
-* The ROFL, Confused Emoji, Sad Face, and Angry Face are all from Emojipedia
+* The ROFL face, Confused Face and Angry Face are all from Emojipedia, while the rest were designed by mets11rap. Huge thanks to him!
