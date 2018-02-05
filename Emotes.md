@@ -8,7 +8,8 @@ The following emotes can be used on all UniChat chatrooms!
 - `i_i` - Eye Roll
 - `o0` - Eyes
 - `:(` - Frown
-- `:D` - Grin 
+- `:D` - Grin
+- `XD` - Laugh
 - `;P` - TeaseWink 
 - `:P` - Tease
 - `:/` - Upset
