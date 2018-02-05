@@ -5,7 +5,7 @@ The following emotes can be used on all UniChat chatrooms!
 - `D:<` - Anger
 - `:O=` - Barf
 - `DX` - Cry
-- `:roll:` - Eye Roll
+- `i_i` - Eye Roll
 - `o0` - Eyes
 - `:(` - Frown
 - `:D` - Grin 
