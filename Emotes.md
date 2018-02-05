@@ -14,3 +14,4 @@ The following emotes can be used on all UniChat chatrooms!
 - `:P` - Tease
 - `:o` - Whistle
 - `;)` - Wink
+- `O.o` - Upset
