@@ -1,7 +1,7 @@
 The following emotes can be used on all UniChat chatrooms!
   
-- `!!!` - Red !
-- `???` - Red ?
+- `!!!` - Red "!"
+- `???` - Red "?"
 - `D:<` - Anger
 - `:O=` - Barf
 - `^-^` - Blush
