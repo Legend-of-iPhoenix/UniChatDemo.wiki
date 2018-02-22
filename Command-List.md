@@ -38,7 +38,7 @@ Be sure to check the [Command Formatting](https://github.com/Legend-of-iPhoenix/
     * `|options [number]`: Gives you `<number>` options on what to do.
     * `|analysis`: Gives a random analysis of the current situation.
 
-* Commands for `SM84CEBot`: (EDITING IN PROGRESS)
+* Commands for `SM84CEBot`:
     * `~droneattack`: <User>: This is an attack of the Universal Paperclips drones.  You'd better run!!
     * `~botattack`: <User>: This is an attack of the UniChat Bots.  RUUUN!!
     * `~cookie`: \_iPhoenix\_, LAX18, others: someone wanted you to have this cookie!
